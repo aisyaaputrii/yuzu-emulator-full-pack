@@ -163,4 +163,4 @@ Bluetooth, not USB. Enable it per game in the input tab.
 
 ---
 
-*Yuzu Emulator · Updated 2026-12-05 · Shared under the MIT License*
+*Yuzu Emulator · Updated 2026-12-06 · Shared under the MIT License*
